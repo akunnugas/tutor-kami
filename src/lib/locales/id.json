@@ -1,0 +1,257 @@
+{
+  "landing_header": "Ekosistem belajar yang disesuaikan untukmu",
+  "landing_title_1": "Apa yang Kami Lakukan",
+  "landing_title_2": "Cara Kerjanya",
+  "landing_title_3": "Kenapa Pilih Kami",
+  "landing_desc_1": "Platform berbasis AI yang bikin belajar lebih personal dan simpel.",
+  "landing_desc_2": "Kamu tinggal kasih tahu mau belajar apa, biar AI kami yang urus semuanya.",
+  "landing_desc_3": "Pantau progres, jelajahi topik seru, dan belajar dengan caramu sendiri.",
+
+  "landing_roadmap_header": "Rencanakan perjalanan belajarmu dengan mudah, sesuai kebutuhanmu!",
+  "landing_roadmap_title_1": "Jalur Belajar yang Dinamis",
+  "landing_roadmap_title_2": "Pantau Progres dengan Visual",
+  "landing_roadmap_title_3": "Pohon Eksplorasi Topik",
+  "landing_roadmap_desc_1": "Bikin roadmap belajar yang personal sesuai minatmu.",
+  "landing_roadmap_desc_2": "Bantu kamu melihat perjalanan belajar secara visual dengan langkah-langkah yang jelas.",
+  "landing_roadmap_desc_3": "Tampilan pohon yang bikin navigasi topik jadi gampang banget.",
+
+  "landing_study_header": "Ubah topik yang rumit jadi materi belajar yang gampang dipahami.",
+  "landing_study_title_1": "Buat Materi Belajar Custom",
+  "landing_study_title_2": "Penjelasan yang Ringkas",
+  "landing_study_title_3": "Konten dalam Berbagai Format",
+  "landing_study_desc_1": "Sediakan materi belajar sesuai preferensimu dan seberapa mendalam kamu ingin belajar.",
+  "landing_study_desc_2": "Ringkasan simpel buat cepat ngerti topik apa aja.",
+  "landing_study_desc_3": "Dukung format teks, poin-poin, hingga media kaya untuk gaya belajar yang beragam.",
+
+  "landing_question_header": "Pahami lebih dalam dengan pertanyaan yang dikurasi secara lengkap.",
+  "landing_question_title_1": "Bikin Pertanyaan Khusus Topik",
+  "landing_question_title_2": "Format Pertanyaan yang Terstruktur",
+  "landing_question_title_3": "Tingkat Kesulitan yang Dinamis",
+  "landing_question_desc_1": "Ciptakan pertanyaan spesifik untuk topik apa aja buat nguji pengetahuanmu.",
+  "landing_question_desc_2": "Tersedia pertanyaan pilihan ganda, jawaban singkat, hingga esai untuk kebutuhan belajar yang beragam.",
+  "landing_question_desc_3": "Sesuaikan kompleksitas pertanyaan berdasarkan progres dan tujuan belajarmu.",
+
+  "landing_lms_header": "Kelola belajar dengan mudah, personal, dan terorganisir.",
+  "landing_lms_title_1": "Modul Belajar yang Dipersonalisasi",
+  "landing_lms_title_2": "Pantau Progres & Pencapaian",
+  "landing_lms_title_3": "Kuis & Tugas Interaktif",
+  "landing_lms_desc_1": "Bikin modul sesuai kebutuhan individu atau tim.",
+  "landing_lms_desc_2": "Tampilkan analitik detail untuk memantau pencapaian dan target.",
+  "landing_lms_desc_3": "Integrasi kuis dan tugas langsung ke dalam pengalaman belajar.",
+
+  "load_head_material": "Menyiapkan Materi Belajar Kamu...",
+  "load_desc_material": "Sabar ya! Sedang dibuatkan konten belajar khusus buat kamu.",
+  "load_head_question": "Membuat Daftar Pertanyaan Kamu...",
+  "load_desc_question": "Sebentar ya! Daftar pertanyaan kamu sedang diproses.",
+  "load_head_roadmap": "Menyusun Roadmap Belajar Kamu...",
+  "load_desc_roadmap": "Tunggu sebentar! Sedang dibuatkan jalur belajar terbaik untuk kamu.",
+  "load_head_lms": "Menyiapkan LMS Kamu...",
+  "load_desc_lms": "Proses ini agak lama nih—santai dulu sambil sistem belajar kamu disiapkan.",
+
+  "empty_head_material": "Materi Belajar Kosong? Ayo Tambah!",
+  "empty_desc_material": "Tambahkan sumber belajar Anda biar belajar jadi lebih mudah",
+  "empty_head_question": "Wah, Belum Ada Pertanyaan!",
+  "empty_desc_question": "Masih kosong nih. Tambahkan beberapa pertanyaan untuk memulai!",
+  "empty_head_roadmap": "Belum Ada Roadmap? Yuk, Buat Sekarang!",
+  "empty_desc_roadmap": "Buat roadmap untuk melacak dan mencapai tujuan belajar Anda.",
+  "empty_head_lms": "Belum Ada Konten—Mari Buat Sekarang!",
+  "empty_desc_lms": "Gunakan tools ini untuk menghasilkan konten belajar dengan cepat dan mudah.",
+
+  "initial_head_material": "Mulai Membuat Materi Belajarmu!",
+  "initial_desc_material": "Beritahu kami apa yang ingin kamu pelajari, dan kami akan membuat materi yang sesuai dengan kebutuhanmu. Mari kita bangun jalur pembelajaranmu, langkah demi langkah!",
+  "initial_head_question": "Ayo Mulai dengan Pertanyaanmu!",
+  "initial_desc_question": "Mulailah dengan memilih daftar pertanyaan yang ingin kamu buat. Kami siap membantu memulai dengan beberapa pilihan—tinggal pilih topik, dan kita mulai!",
+  "initial_head_roadmap": "Buat Roadmap Pembelajaranmu!",
+  "initial_desc_roadmap": "Mulailah dengan membuat roadmap pribadi. Pilih topik yang ingin kamu pelajari, tentukan kecepatanmu, dan mari kita susun jalur menuju kesuksesan!",
+  "initial_head_lms": "Mari Mulai Belajar!",
+  "initial_desc_lms": "Tentukan preferensi belajarmu, dan kami akan bantu membuatkan kursus serta mengelola progresmu. Siap memulai perjalanan belajarmu?",
+
+  "create_subject_head": "Mau fokus ke pelajaran apa?",
+  "create_subject_desc": "Ini akan bantu kita mengategorikan dan mengatur materi belajarmu biar lebih gampang diakses dan difilter nanti.",
+
+  "create_topic_head": "Mau belajar topik apa?",
+  "create_topic_desc": "Kita akan sesuaikan isi roadmap khusus untuk topik ini biar sesuai sama tujuan belajarmu.",
+
+  "create_proficiency_head": "Seberapa paham kamu dengan topik ini?",
+  "create_proficiency_desc": "Kita perlu tahu tingkat pemahamanmu sekarang biar bisa bikin jalur belajar yang cocok buatmu.",
+
+  "create_goals_head": "Apa yang pengen kamu capai?",
+  "create_goals_desc": "Kita bakal coba samakan dengan tujuanmu buat bikin roadmap belajar yang pas.",
+
+  "create_total_question_head": "Berapa banyak pertanyaan yang kamu mau?",
+  "create_total_question_desc": "Tentukan jumlah total pertanyaan, kita bakal bikin sesuai preferensimu.",
+
+  "create_question_type_head": "Jenis pertanyaan apa yang kamu suka?",
+  "create_question_type_desc": "Pilih format pertanyaan yang paling cocok buat gayamu belajar, seperti pilihan ganda, benar/salah, atau esai pendek.",
+
+  "create_difficulty_head": "Gimana pengaturan tingkat kesulitannya?",
+  "create_difficulty_desc": "Tentukan tingkat kesulitan pertanyaan sesuai tujuan belajar dan preferensimu.",
+
+  "create_timeline_head": "Berapa lama waktu yang kamu mau untuk roadmap ini?",
+  "create_timeline_desc": "Atur timeline biar sesuai dengan jadwal dan tujuan belajarmu.",
+
+  "create_audience_head": "Siapa target pengguna dari pertanyaan ini?",
+  "create_audience_desc": "Tentukan audiensnya biar kontennya pas untuk mereka.",
+
+  "create_timelimit_head": "Batas Waktu",
+  "create_timelimit_desc": "Putuskan apakah mau ada batas waktu untuk menjawab. Batas waktu bisa bikin lebih menantang atau simulasi kondisi ujian nyata.",
+
+  "create_inclanswers_head": "Tampilkan Jawaban",
+  "create_inclanswers_desc": "Centang opsi ini untuk menampilkan jawaban yang benar setelah tiap pertanyaan.",
+
+  "create_inclexplanation_head": "Tampilkan Penjelasan",
+  "create_inclexplanation_desc": "Aktifkan opsi ini untuk menyediakan penjelasan detail bersama jawaban biar lebih paham.",
+
+  "create_format_material_head": "Mau materi disajikan dalam format apa?",
+  "create_format_material_desc": "Pilih format yang kamu suka, seperti teks, slide, atau gaya tanya jawab, untuk pengalaman belajar yang personal.",
+
+  "create_detail_material_head": "Seberapa detail isi materinya?",
+  "create_detail_material_desc": "Pilih antara penjelasan detail untuk belajar mendalam atau ringkasan singkat untuk pemahaman cepat.",
+
+  "create_lms_review_head": "Gimana caramu menguji pemahaman?",
+  "create_lms_review_desc": "Pilih antara mengumpulkan proyek capstone untuk unjuk kemampuan atau mengambil kuis untuk memperkuat pengetahuanmu.",
+
+  "explanation_zero_knowledge": "Aku mulai dari nol.",
+  "explanation_zero_knowledge_desc1": "Kontennya bakal mencakup konsep dasar dan materi pengantar.",
+  "explanation_zero_knowledge_desc2": "Diasumsikan belum pernah kenal topik ini sebelumnya, jadi pendekatannya ramah buat pemula.",
+
+  "explanation_basic_understanding": "Aku tahu sedikit tentang topik ini.",
+  "explanation_basic_understanding_desc1": "Fokus untuk mengembangkan pengetahuan dasar kamu.",
+  "explanation_basic_understanding_desc2": "Dimulai dari konsep dasar untuk memperkenalkan ide-ide tingkat menengah.",
+
+  "explanation_intermediate_knowledge": "Aku cukup paham topik ini.",
+  "explanation_intermediate_knowledge_desc1": "Memberikan konsep lanjutan dan contoh detail untuk memperdalam pemahaman.",
+  "explanation_intermediate_knowledge_desc2": "Diasumsikan kamu sudah paham dasar dan beberapa aspek menengah dari topik ini.",
+
+  "explanation_expert_knowledge": "Aku sudah sangat familiar dengan topik ini.",
+  "explanation_expert_knowledge_desc1": "Menyediakan analisis mendalam dan wawasan lanjutan untuk mencapai keahlian.",
+  "explanation_expert_knowledge_desc2": "Fokus pada teori kompleks, aplikasi dunia nyata, dan materi yang menantang.",
+
+  "explanation_explain_myself": "Aku mau jelasin sejauh mana aku paham topik ini.",
+  "explanation_explain_myself_desc1": "Kamu bisa kasih input detail tentang tingkat pemahamanmu.",
+  "explanation_explain_myself_desc2": "Biar materinya benar-benar sesuai sama kebutuhanmu.",
+
+  "explanation_basic_goals": "Dirancang untuk mengenalkan konsep dan istilah dasar.",
+  "explanation_basic_goals_desc1": "Fokus pada pengetahuan dasar biar kamu bisa mulai belajar.",
+  "explanation_basic_goals_desc2": "Memberikan gambaran topik-topik penting untuk memahami subjek ini.",
+  "explanation_basic_goals_desc3": "Cocok untuk pemula atau yang baru mau eksplorasi area baru.",
+
+  "explanation_subject_goals": "Bertujuan untuk pemahaman mendalam dan keahlian.",
+  "explanation_subject_goals_desc1": "Mencakup materi belajar detail dan konsep lanjutan.",
+  "explanation_subject_goals_desc2": "Meliputi semua aspek dari subjek ini untuk mencapai tingkat mahir.",
+  "explanation_subject_goals_desc3": "Paling cocok untuk yang mau jadi spesialis atau punya keahlian profesional.",
+
+  "explanation_exam_goals": "Dirancang untuk sukses di ujian tertentu.",
+  "explanation_exam_goals_desc1": "Menyertakan latihan soal, ujian tiruan, dan strategi manajemen waktu.",
+  "explanation_exam_goals_desc2": "Fokus pada topik yang sering diujikan dan pola ujian.",
+  "explanation_exam_goals_desc3": "Pas banget buat pelajar atau profesional yang persiapan ujian sertifikasi atau akademik.",
+
+  "explanation_project_goals": "Mendorong penerapan pengetahuan lewat tugas praktis.",
+  "explanation_project_goals_desc1": "Menyediakan panduan langkah-langkah untuk membangun proyek nyata.",
+  "explanation_project_goals_desc2": "Bantu memperkuat pemahaman teori lewat solusi masalah praktis.",
+  "explanation_project_goals_desc3": "Cocok untuk yang mau pengalaman langsung dan punya portofolio.",
+
+  "explanation_general_goals": "Fokus pada pembelajaran luas dan beragam.",
+  "explanation_general_goals_desc1": "Memberikan gambaran banyak topik tanpa terlalu mendalam.",
+  "explanation_general_goals_desc2": "Mendorong eksplorasi dan rasa ingin tahu untuk belajar seumur hidup.",
+  "explanation_general_goals_desc3": "Cocok untuk yang ingin tetap update atau belajar untuk hiburan.",
+
+  "explanation_no_timeline": "Belajar santai tanpa tenggat waktu.",
+  "explanation_no_timeline_desc1": "Kamu bisa belajar sesuai kecepatanmu sendiri tanpa tekanan.",
+  "explanation_no_timeline_desc2": "Pas buat yang jadwalnya nggak pasti atau belajar santai aja.",
+
+  "explanation_onethree_timeline": "Rencana belajar intensif jangka pendek.",
+  "explanation_onethree_timeline_desc1": "Fokus dan cepat untuk capai tujuan dalam waktu singkat.",
+  "explanation_onethree_timeline_desc2": "Ideal buat yang waktunya terbatas atau punya deadline mendesak.",
+
+  "explanation_threesix_timeline": "Belajar seimbang dengan ritme sedang.",
+  "explanation_threesix_timeline_desc1": "Kasih waktu cukup untuk mendalami topik dan latihan.",
+  "explanation_threesix_timeline_desc2": "Cocok buat progress stabil sambil tetap urus aktivitas lain.",
+
+  "explanation_sixtwelve_timeline": "Belajar jangka panjang yang komprehensif.",
+  "explanation_sixtwelve_timeline_desc1": "Mencakup materi mendalam dengan penilaian berkala.",
+  "explanation_sixtwelve_timeline_desc2": "Terbaik untuk yang punya target besar atau ingin mahir.",
+
+  "explanation_twelvemore_timeline": "Belajar panjang untuk eksplorasi detail.",
+  "explanation_twelvemore_timeline_desc1": "Kasih waktu buat paham materi secara menyeluruh tanpa terburu-buru.",
+  "explanation_twelvemore_timeline_desc2": "Ideal buat topik kompleks, pelajar tingkat lanjut, atau yang persiapan milestone besar.",
+
+  "explanation_mcq": "Format serbaguna untuk tes pengetahuan luas.",
+  "explanation_mcq_desc1": "Kasih beberapa pilihan, dengan satu jawaban yang benar.",
+  "explanation_mcq_desc2": "Cocok buat uji pengetahuan di berbagai topik dengan efisien.",
+  "explanation_mcq_desc3": "Pas buat yang suka pilihan terstruktur dan jawaban pasti.",
+
+  "explanation_fill_blank": "Tes kemampuan mengingat informasi spesifik.",
+  "explanation_fill_blank_desc1": "Kamu harus isi kata, frasa, atau angka yang hilang.",
+  "explanation_fill_blank_desc2": "Bantu tingkatkan daya ingat dan pengenalan detail.",
+  "explanation_fill_blank_desc3": "Cocok untuk memperkuat fakta dan konsep penting.",
+
+  "explanation_truefalse": "Fokus untuk menguji pemahaman tentang pernyataan fakta.",
+  "explanation_truefalse_desc1": "Cepat dijawab dan direview, cocok buat kuis yang santai dan cepat.",
+  "explanation_truefalse_desc2": "Mendorong berpikir kritis dan memahami kebenaran dasar.",
+  "explanation_truefalse_desc3": "Pas buat memastikan pemahaman dasar.",
+
+  "explanation_short_answer": "Uji pemahaman mendalam dan kemampuan menyampaikan ide.",
+  "explanation_short_answer_desc1": "Harus jawab pertanyaan terbuka dengan tulisan singkat.",
+  "explanation_short_answer_desc2": "Bisa nunjukin pemahaman kamu dengan kata-katamu sendiri.",
+  "explanation_short_answer_desc3": "Cocok untuk bahas konsep yang lebih detail dan mendalam.",
+
+  "explanation_mixed_question": "Menggabungkan berbagai format untuk penilaian yang lebih lengkap.",
+  "explanation_mixed_question_desc1": "Memadukan soal pilihan ganda, isian, benar/salah, dan jawaban singkat dalam satu set.",
+  "explanation_mixed_question_desc2": "Memberikan metode evaluasi yang beragam, cocok untuk berbagai gaya belajar.",
+  "explanation_mixed_question_desc3": "Cocok untuk memperluas pemahaman dan menguji pengetahuan dari berbagai sudut.",
+
+  "explanation_beginner_difficulty": "Dirancang untuk belajar dasar dan eksplorasi awal.",
+  "explanation_beginner_difficulty_desc1": "Pertanyaannya simpel dengan konsep dasar.",
+  "explanation_beginner_difficulty_desc2": "Pas buat pemula yang baru belajar atau mau bangun kepercayaan diri.",
+
+  "explanation_intermediate_difficulty": "Untuk yang sudah punya pemahaman awal.",
+  "explanation_intermediate_difficulty_desc1": "Pertanyaannya butuh penerapan pengetahuan dan penalaran.",
+  "explanation_intermediate_difficulty_desc2": "Cocok buat yang mau memperdalam penguasaan materi.",
+
+  "explanation_expert_difficulty": "Dirancang buat yang udah mahir dan cari tantangan.",
+  "explanation_expert_difficulty_desc1": "Fokus pada topik rumit dan pemikiran kritis.",
+  "explanation_expert_difficulty_desc2": "Pas buat yang mau spesialisasi atau tingkat profesional.",
+
+  "explanation_mixed_difficulty": "Gabungan pertanyaan level pemula, menengah, dan mahir.",
+  "explanation_mixed_difficulty_desc1": "Kasih evaluasi menyeluruh di berbagai level kesulitan.",
+  "explanation_mixed_difficulty_desc2": "Cocok buat yang mau set soal beragam dan lengkap.",
+
+  "explanation_progressive_difficulty": "Kesulitan meningkat dari mudah ke menantang.",
+  "explanation_progressive_difficulty_desc1": "Dimulai dengan pertanyaan dasar dan berkembang ke topik kompleks.",
+  "explanation_progressive_difficulty_desc2": "Pas buat yang mau bangun kepercayaan diri dan keterampilan secara bertahap.",
+
+  "explanation_mixed_format": "Kombinasi format untuk variasi.",
+  "explanation_mixed_format_desc1": "Ada teks, poin-poin, dan tanya-jawab untuk pengalaman belajar yang beragam.",
+  "explanation_mixed_format_desc2": "Seimbang antara kemudahan baca dan kedalaman materi.",
+
+  "explanation_list_format": "Poin-poin ringkas biar jelas.",
+  "explanation_list_format_desc1": "Informasi diatur dalam poin-poin yang mudah dibaca.",
+  "explanation_list_format_desc2": "Cocok buat referensi cepat dan bikin catatan.",
+
+  "explanation_paragraph_format": "Penjelasan detail dalam format teks.",
+  "explanation_paragraph_format_desc1": "Menyajikan informasi dalam paragraf yang mengalir dan padu.",
+  "explanation_paragraph_format_desc2": "Cocok buat membaca mendalam dan pemahaman menyeluruh.",
+
+  "explanation_custom_format": "Dibuat sesuai preferensimu.",
+  "explanation_custom_format_desc1": "Kamu bisa tentuin format atau kombinasi yang kamu suka.",
+  "explanation_custom_format_desc2": "Biar penyajian konten sesuai gaya belajarmu.",
+
+  "explanation_content_detailed": "Penjelasan lengkap dan mendalam.",
+  "explanation_content_detailed_desc1": "Menyajikan eksplorasi topik yang mendalam dengan contoh dan konteks detail.",
+  "explanation_content_detailed_desc2": "Cocok buat yang mau mahir atau bahas topik kompleks.",
+
+  "explanation_content_concise": "Singkat dan langsung ke intinya.",
+  "explanation_content_concise_desc1": "Fokus ke ide utama tanpa basa-basi.",
+  "explanation_content_concise_desc2": "Pas buat belajar cepat atau sekadar penyegaran pengetahuan.",
+
+  "explanation_quiz_review": "Perkuat teori dan persiapan ujian.",
+  "explanation_quiz_review_desc1": "Mencakup semua materi dari LMS untuk evaluasi menyeluruh.",
+  "explanation_quiz_review_desc2": "Ada batas waktu untuk simulasi kondisi ujian sebenarnya.",
+  "explanation_quiz_review_desc3": "Berisi sekitar 40 soal untuk mengukur pemahaman dan retensi.",
+
+  "explanation_capstone_review": "Kembangkan keterampilan praktis lewat penerapan langsung.",
+  "explanation_capstone_review_desc1": "Butuh menerapkan teori dan keterampilan untuk bikin proyek yang berarti.",
+  "explanation_capstone_review_desc2": "Ada panduan langkah-langkah untuk membantu prosesnya.",
+  "explanation_capstone_review_desc3": "Fokus pada implementasi nyata untuk pemahaman lebih dalam dan pemecahan masalah di dunia nyata."
+}
